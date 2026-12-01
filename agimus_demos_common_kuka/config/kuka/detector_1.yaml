@@ -25,8 +25,8 @@
   ros__parameters:
     camera:
       serial: "21773624"
-      exposure_time: 0.07
-      gain: 20.0
+      exposure_time: 0.05
+      gain: 8.0
       publish_raw: false
       publish_plane: true
       period: 0.5

@@ -28,16 +28,17 @@
       w_qdot: [0.5]
       w_qddot: [0.000001]
       w_robot_effort: [0.0008]
-      w_pose: [500.0]
+      w_pose: [300.0]
       speed: 0.4
       goal_tolerance: 0.05
       goal_tolerance_boost: 5.0
-      goal_weight_boost: 3.0
+      goal_weight_boost: 2.0
       duration: 0.1
 
     params_prepare:
       w_pose: [2500.0]
       goal_tolerance: 0.01
+      goal_weight_boost: 3.0
       speed: 0.3
 
     params_pre_hole:
